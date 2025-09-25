@@ -1,0 +1,18 @@
+data types classify tha type of variable can hold. Python automatically assigns a data type based on tha value you give it
+
+int: Represent integer number (whole number positive or negative) without a decimal point 
+Examples:10,-500,0
+
+float: Represents real number with a decimal point 
+Examples:3.10,-0.01,2.0
+
+float:Represents real number with a decimal 
+point:3.14,-0.01,2.0
+boolean(bool):Represents one of two values :true or false: used for logical operations
+Examples:is valid = True is empty = false
+
+
+A Variable is a container for storing data values in a program
+Example:
+fav fruit = "apple"
+Here fav fruit is a variable containg "apple"
